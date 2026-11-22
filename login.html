@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7f70cf">
+  <title>ArtHub - Login</title>
+  <link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- Header ungu -->
+  <header class="hero" id="hero" data-mode="register">
+    <button class="back" id="backBtn" type="button" aria-label="Kembali">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+    </button>
+    <h1 id="heroTitle"><span class="l1">Welcome Mate!</span><span class="l2">Lets start to new experience!</span></h1>
+    <p>The customer is very important, the customer will be followed by the customer.</p>
+  </header>
+
+  <!-- Sheet putih -->
+  <main class="sheet">
+    <div class="tabs" role="tablist">
+      <button class="tab" id="tabRegister" role="tab" type="button" aria-selected="true">Sign-In</button>
+      <button class="tab" id="tabLogin" role="tab" type="button" aria-selected="false">Login</button>
+    </div>
+
+    <!-- ===== SIGN-IN (REGISTER) ===== -->
+    <form id="registerForm" novalidate autocomplete="on">
+      <div class="stack">
+        <input class="field" type="text" name="nama_lengkap" id="r_nama" placeholder="Enter your full name" autocomplete="name" maxlength="100">
+
+        <div class="dob">
+          <input class="field d" type="text" inputmode="numeric" id="r_dd" placeholder="DD" maxlength="2" autocomplete="bday-day" aria-label="Tanggal lahir (hari)">
+          <input class="field m" type="text" inputmode="numeric" id="r_mm" placeholder="MM" maxlength="2" autocomplete="bday-month" aria-label="Tanggal lahir (bulan)">
+          <input class="field y" type="text" inputmode="numeric" id="r_yyyy" placeholder="YYYY" maxlength="4" autocomplete="bday-year" aria-label="Tanggal lahir (tahun)">
+        </div>
+
+        <input class="field" type="email" name="email" id="r_email" placeholder="Enter your email" autocomplete="email" maxlength="100">
+
+        <div class="pw">
+          <input class="field" type="password" name="password" id="r_pass" placeholder="Enter password" autocomplete="new-password" maxlength="72">
+          <button class="eye" type="button" data-target="r_pass" aria-label="Tampilkan password">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M2.5 14.5C5 8.5 19 8.5 21.5 14.5" stroke="#6b7280" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="14.2" r="3.6" fill="#6b7280"/></svg>
+          </button>
+        </div>
+
+        <input class="field" type="tel" inputmode="tel" name="no_hp" id="r_hp" placeholder="Enter your phone number" autocomplete="tel" maxlength="16">
+      </div>
+
+      <p class="msg" id="r_msg" role="alert"></p>
+      <button class="cta" id="r_btn" type="submit" disabled>Sign-In</button>
+
+      <p class="switch">Already have an account? <a data-go="login">Login Now</a></p>
+    </form>
+
+    <!-- ===== LOGIN ===== -->
+    <form id="loginForm" novalidate hidden autocomplete="on">
+      <div class="stack">
+        <input class="field" type="email" name="email" id="l_email" placeholder="Your email" autocomplete="email">
+
+        <div class="pw">
+          <input class="field" type="password" name="password" id="l_pass" placeholder="Your password" autocomplete="current-password">
+          <button class="eye" type="button" data-target="l_pass" aria-label="Tampilkan password">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M2.5 14.5C5 8.5 19 8.5 21.5 14.5" stroke="#6b7280" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="14.2" r="3.6" fill="#6b7280"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <p class="msg" id="l_msg" role="alert"></p>
+      <button class="cta" id="l_btn" type="submit" disabled>Login</button>
+
+      <div class="or">Or Login with</div>
+      <div class="social">
+        <button type="button" data-social="Facebook" aria-label="Login dengan Facebook"><span class="glyph">f</span></button>
+        <button type="button" data-social="Google" aria-label="Login dengan Google"><span class="glyph">G</span></button>
+        <button type="button" data-social="Apple" aria-label="Login dengan Apple">
+          <svg viewBox="0 0 24 24"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+        </button>
+      </div>
+
+      <p class="switch">Don’t have an account? <a data-go="register">Sign Up Now</a></p>
+    </form>
+  </main>
+
+</div>
+
+<script src="assets/js/auth.js"></script>
+</body>
+</html>

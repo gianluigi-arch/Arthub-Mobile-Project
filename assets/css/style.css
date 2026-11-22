@@ -1,0 +1,50 @@
+/* Style dasar - sesuaikan warna/font/spacing dengan Figma */
+:root {
+  --primary: #6c4cf1;
+  --text: #1f1f2e;
+  --muted: #7a7a8c;
+  --border: #dcdce6;
+  --danger: #d93025;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: #eef0f6;
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+}
+.phone {
+  width: 100%;
+  max-width: 420px;
+  min-height: 100vh;
+  background: #fff;
+  padding: 64px 24px 32px;
+}
+.title { font-size: 28px; margin: 0 0 8px; }
+.subtitle { color: var(--muted); margin: 0 0 32px; }
+label { display: block; font-size: 14px; margin: 16px 0 6px; }
+input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  font-size: 15px;
+  outline: none;
+}
+input:focus { border-color: var(--primary); }
+.pw-wrap { position: relative; }
+.toggle {
+  position: absolute; right: 12px; top: 50%; transform: translateY(-50%);
+  background: none; border: 0; color: var(--primary); font-size: 13px; cursor: pointer;
+}
+.error { color: var(--danger); font-size: 14px; margin: 12px 0 0; }
+.btn {
+  display: block; width: 100%; margin-top: 24px; padding: 14px;
+  background: var(--primary); color: #fff; border: 0; border-radius: 12px;
+  font-size: 16px; font-weight: 600; text-align: center; text-decoration: none; cursor: pointer;
+}
+.btn:disabled { opacity: .6; cursor: not-allowed; }
+.footer { text-align: center; color: var(--muted); margin-top: 24px; font-size: 14px; }
+.footer a { color: var(--primary); text-decoration: none; font-weight: 600; }
