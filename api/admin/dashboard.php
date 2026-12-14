@@ -38,8 +38,11 @@ if ($q5 && ($r = $q5->fetch_assoc())) {
     $metrics['active_events'] = (int) $r['act'];
 }
 
-$q6 = $conn->query("SELECT COUNT(*) AS ls FROM kategori_tiket WHERE stok <= stok_min");
-if ($q6) $metrics['low_stock_count'] = (int) $q6->fetch_assoc()['ls'];
+$q6 = $conn->query("SELECT COUNT(*) AS total_tiers, SUM(CASE WHEN stok <= stok_min THEN 1 ELSE 0 END) AS ls FROM kategori_tiket");
+if ($q6 && ($r = $q6->fetch_assoc())) {
+    $metrics['low_stock_count'] = (int) $r['ls'];
+    $metrics['total_tiers'] = (int) $r['total_tiers'];
+}
 
 $q7 = $conn->query("SELECT COUNT(*) AS ao, SUM(CASE WHEN status='menunggu_pembayaran' THEN 1 ELSE 0 END) AS po, SUM(CASE WHEN status='lunas' THEN 1 ELSE 0 END) AS co FROM pemesanan");
 if ($q7 && ($r = $q7->fetch_assoc())) {
@@ -108,7 +111,7 @@ $series = array_reverse($series);
 $recent = [];
 $rSql = "
 SELECT p.kode_pesan, p.tgl_pesan, p.total, p.status, pg.nama_lengkap,
-       e.nama_event, kt.nama_kategori AS nama_tiket, d.quantity
+       e.nama_event, e.poster_url, kt.nama_kategori AS nama_tiket, d.quantity
 FROM pemesanan p
 JOIN pengguna pg ON pg.id_pengguna = p.id_pengguna
 JOIN detail_pemesanan d ON d.kode_pesan = p.kode_pesan
@@ -120,6 +123,8 @@ LIMIT 10";
 $rr = $conn->query($rSql);
 if ($rr) {
     while ($row = $rr->fetch_assoc()) {
+        $poster = trim((string) ($row['poster_url'] ?? ''));
+        $posterSrc = $poster !== '' ? (preg_match('/^https?:\/\//i', $poster) ? $poster : '../assets/img/' . ltrim($poster, '/')) : '../assets/img/default-poster.jpg';
         $recent[] = [
             'kode_pesan'   => $row['kode_pesan'],
             'tgl_pesan'    => $row['tgl_pesan'],
@@ -127,6 +132,7 @@ if ($rr) {
             'status'       => $row['status'],
             'nama_lengkap' => $row['nama_lengkap'],
             'nama_event'   => $row['nama_event'],
+            'poster_src'   => $posterSrc,
             'nama_tiket'   => $row['nama_tiket'],
             'quantity'     => (int) $row['quantity'],
         ];
