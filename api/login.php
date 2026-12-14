@@ -42,8 +42,11 @@ $_SESSION['user_id']   = $user['id_pengguna'];
 $_SESSION['user_name'] = $user['nama_lengkap'];
 $_SESSION['role']      = $user['role']; // 'user' atau 'admin'
 
+$redirect = ($user['role'] === 'admin') ? 'admin/index.php' : 'home.php';
+
 echo json_encode([
     'success'  => true,
     'message'  => 'Login berhasil',
-    'redirect' => 'home.php',
+    'role'     => $user['role'],
+    'redirect' => $redirect,
 ]);

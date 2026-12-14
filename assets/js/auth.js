@@ -31,7 +31,11 @@ document.querySelectorAll('[data-go]').forEach((el) =>
   el.addEventListener('click', (e) => { e.preventDefault(); setMode(el.dataset.go); })
 );
 $('backBtn').addEventListener('click', () => {
-  if (history.length > 1) history.back();
+  if (document.referrer && document.referrer.startsWith(location.origin) && history.length > 1) {
+    history.back();
+  } else {
+    window.location.href = 'index.php';
+  }
 });
 setMode(location.hash === '#login' ? 'login' : 'register', false);
 
