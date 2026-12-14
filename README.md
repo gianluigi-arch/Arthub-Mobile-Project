@@ -14,16 +14,10 @@
 
 ## Project Introduction Video
 
-<p align="center">
-  <a href="docs/arthub-intro.mp4" title="Tonton Video Perkenalan ArtHub Full HD 1080p 60fps">
-    <img src="docs/arthub-preview.gif" alt="ArtHub Full-Stack Introduction Video Preview" width="100%" />
-  </a>
-</p>
+https://github.com/user-attachments/assets/26f04de5-81b6-4992-b379-e098051bdb4a
 
 <p align="center">
-  <a href="docs/arthub-intro.mp4"><strong>&#9654; Tonton / Unduh Video Full HD 1080p 60fps (MP4 + UI Sound Effects)</strong></a>
-  <br />
-  <sub>Dibuat secara programatik dengan <strong>Remotion</strong> &mdash; menampilkan animasi logo ArtHub, alur Customer Mobile-First, Dashboard Administrator Desktop, dan arsitektur Full-Stack (HTML/CSS/JS &rarr; PHP 8 REST API &amp; OOP &rarr; MySQL 8).</sub>
+  <sub><strong>Full HD 1080p &middot; 60fps &middot; UI Sound Effects</strong> &mdash; Dibuat secara programatik dengan <strong>Remotion</strong>, menampilkan animasi logo ArtHub, alur Customer Mobile-First, Dashboard Administrator Desktop, dan arsitektur Full-Stack (HTML/CSS/JS &rarr; PHP 8 REST API &amp; OOP &rarr; MySQL 8). Salinan offline tersedia di <a href="docs/arthub-intro.mp4"><code>docs/arthub-intro.mp4</code></a>.</sub>
 </p>
 
 ---
