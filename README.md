@@ -8,11 +8,29 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-ES6%20Vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![UI](https://img.shields.io/badge/UI-Mobile--First%20%2B%20Admin%20Bento-7869D1?style=flat-square)
 ![Accessibility](https://img.shields.io/badge/Accessibility-WCAG%202.1%20AA-22A046?style=flat-square)
+![Intro Video](https://img.shields.io/badge/Intro%20Video-1080p%2060fps%20Remotion-7869D1?style=flat-square)
+
+---
+
+## Project Introduction Video
+
+<p align="center">
+  <a href="docs/arthub-intro.mp4" title="Tonton Video Perkenalan ArtHub Full HD 1080p 60fps">
+    <img src="docs/arthub-preview.gif" alt="ArtHub Full-Stack Introduction Video Preview" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="docs/arthub-intro.mp4"><strong>&#9654; Tonton / Unduh Video Full HD 1080p 60fps (MP4 + UI Sound Effects)</strong></a>
+  <br />
+  <sub>Dibuat secara programatik dengan <strong>Remotion</strong> &mdash; menampilkan animasi logo ArtHub, alur Customer Mobile-First, Dashboard Administrator Desktop, dan arsitektur Full-Stack (HTML/CSS/JS &rarr; PHP 8 REST API &amp; OOP &rarr; MySQL 8).</sub>
+</p>
 
 ---
 
 ## Table of Contents
 
+- [Project Introduction Video](#project-introduction-video)
 - [Overview](#overview)
 - [UI Showcase](#ui-showcase)
 - [Key Features](#key-features)
@@ -208,6 +226,8 @@ All seeded accounts share the password: **`password123`**
 
 ## Documentation
 
+- **Project Introduction Video (1080p 60fps MP4):** [docs/arthub-intro.mp4](docs/arthub-intro.mp4)
+  26-second animated product & full-stack architecture showcase rendered with Remotion.
 - **Full User Manual (Indonesian, 24 pages):** [docs/USER_MANUAL_ARTHUB.pdf](docs/USER_MANUAL_ARTHUB.pdf)
   Covers installation, local IPv4 mobile access, full customer booking & E-Ticket guide, administrator dashboard workflows, and troubleshooting.
 - **Database Schema:** [database/arthub_database_v2.sql](database/arthub_database_v2.sql)
